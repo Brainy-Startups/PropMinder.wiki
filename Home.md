@@ -16,7 +16,7 @@ Managing rental properties involves juggling numerous responsibilities, from ten
 PropMinder emerges as the ultimate solution to streamline property management operations. With its user-friendly interface and comprehensive features, this application empowers property owners, managers, and tenants to seamlessly interact, communicate, and collaborate.
 
 ## Value Proposition:
-The core value proposition of PropMinder lies in its ability to offer a unified platform that simplifies property management tasks, enhances communication, and ensures transparency. By automating processes and centralizing information, users can save time, reduce stress, and focus on what truly matters.
+The core value proposition of PropMinder lies in its ability to offer a unified platform that simplifies property management tasks, enhances communication, and ensures transparency. By automating processes and centralizing information, users can save time, reduce stress, and focus on what truly matters. [Read More...](https://github.com/Brainy-Startups/PropMinder/wiki/Value-Proposition)
 
 ## Market Opportunity:
 The real estate market is vast and growing, making property management an essential and untapped niche. As the number of properties and rental units continues to rise, the need for efficient management tools becomes increasingly critical. PropMinder enters this landscape to address the pain points and seize a significant market opportunity.
