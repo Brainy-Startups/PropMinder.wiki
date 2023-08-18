@@ -16,13 +16,17 @@ Managing rental properties involves juggling numerous responsibilities, from ten
 PropMinder emerges as the ultimate solution to streamline property management operations. With its user-friendly interface and comprehensive features, this application empowers property owners, managers, and tenants to seamlessly interact, communicate, and collaborate.
 
 ## Value Proposition:
-The core value proposition of PropMinder lies in its ability to offer a unified platform that simplifies property management tasks, enhances communication, and ensures transparency. By automating processes and centralizing information, users can save time, reduce stress, and focus on what truly matters. [Read More...](https://github.com/Brainy-Startups/PropMinder/wiki/Value-Proposition)
+The core value proposition of PropMinder lies in its ability to offer a unified platform that simplifies property management tasks, enhances communication, and ensures transparency. By automating processes and centralizing information, users can save time, reduce stress, and focus on what truly matters.
+
+https://github.com/Brainy-Startups/PropMinder/wiki/Value-Proposition
 
 ## Market Opportunity:
 The real estate market is vast and growing, making property management an essential and untapped niche. As the number of properties and rental units continues to rise, the need for efficient management tools becomes increasingly critical. PropMinder enters this landscape to address the pain points and seize a significant market opportunity.
 
 ## Go-to-Market Strategy:
 PropMinder's Go-to-Market strategy is a dual-pronged approach targeting property owners, managers, and tenants. Through direct sales, we'll establish a strong online presence, utilizing digital marketing and limited-time offers to engage customers. Simultaneously, our Channel Partner Program will enlist real estate agencies, property management firms, and tech consultants to promote PropMinder, armed with comprehensive training, co-branded materials, and a commission-based revenue model. With a blend of direct outreach and strategic partnerships, we aim to drive adoption, enhance efficiency, and solidify PropMinder's position as the go-to solution in property management.
+
+https://github.com/Brainy-Startups/PropMinder/wiki/Channel-Partner-Model
 
 ## Marketing and Sales Plan:
 The application's marketing and sales plan encompasses online and offline channels, including social media advertising, content marketing, and participation in real estate industry events. Through these efforts, PropMinder aims to build a strong brand presence and attract a substantial user base.
